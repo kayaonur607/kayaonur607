@@ -1,42 +1,55 @@
-<p align="center">
-  <img src="assets/profile-header.svg" alt="Onur Kaya — independent developer building useful software and open-source tools" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trace-dark.svg">
+  <img src="assets/trace-light.svg" width="100%" alt="A seismogram that turns into a barcode">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/kayaonur607?tab=repositories">Projects</a> ·
-  <a href="https://apps.apple.com/tr/developer/onur-kaya/id6778129854">App Store</a> ·
-  <a href="https://x.com/kayaonur607">X</a> ·
-  <a href="mailto:kayaonur607@gmail.com">Email</a>
-</p>
+# Onur Kaya
 
-I'm **Onur**, an independent software developer based in Türkiye. I build software from the first idea through implementation, design and release. I care about clear interfaces, maintainable code and tools that solve practical problems.
+I'm an independent developer in Türkiye. I make apps for iPhone, iPad and Mac, and I do the whole job myself: design,
+Swift code, backend, App Store release and support.
 
-My open-source work focuses on **developer tooling, MCP servers and reusable AI skills**. The projects I publish here are free and open source, with documented setup, versioned changes and clear limits.
+The line above is my work so far. It starts as an earthquake and ends as a barcode.
 
-## Featured project
+## On the App Store
 
-### [Apple Native Engineer](https://github.com/kayaonur607/apple-native-engineer-mcp)
+<table>
+  <tr>
+    <td width="96"><a href="https://apps.apple.com/app/id6787776158"><img src="assets/sismik.png" width="72" alt="Sismik icon"></a></td>
+    <td>
+      <b><a href="https://apps.apple.com/app/id6787776158">Sismik</a></b><br>
+      Earthquake alerts and maps for iPhone and iPad. It combines nine seismological agencies in one feed and shows a
+      quake once, even when several of them report it. Available in 14 languages.
+    </td>
+  </tr>
+  <tr>
+    <td width="96"><a href="https://apps.apple.com/app/id6778129852"><img src="assets/qr.png" width="72" alt="QR Reader and Generator icon"></a></td>
+    <td>
+      <b><a href="https://apps.apple.com/app/id6778129852">QR Reader &amp; Generator</a></b><br>
+      Scans, creates and designs QR codes and barcodes. It explains why a link looks suspicious before you open it.
+      No ads, no account, no tracking.
+    </td>
+  </tr>
+</table>
 
-An Apple development and design toolkit for AI assistants, combining local audits, Apple documentation research and repeatable review workflows.
+## What I work with
 
-- **Inspect and review:** SwiftUI, accessibility heuristics, privacy manifests, localization and release checks.
-- **Research and prepare:** Apple API documentation, platform availability, design tokens and App Store assets.
-- **See the evidence:** regression tests, recorded MCP calls, an animated walkthrough and documented limitations.
-- **Use it freely:** MIT licensed, local execution and versioned GitHub releases.
+**Apps.** Swift 6, SwiftUI and UIKit. SwiftData and CloudKit for storage, StoreKit 2 for purchases, MapKit, Vision
+and PDFKit where the product needs them.
 
-[Explore the repository](https://github.com/kayaonur607/apple-native-engineer-mcp) · [Watch the walkthrough](https://github.com/kayaonur607/apple-native-engineer-mcp/blob/main/assets/demo/usage-demo.mp4) · [Read the releases](https://github.com/kayaonur607/apple-native-engineer-mcp/releases)
+**Beyond the app icon.** Widgets, Live Activities, Siri and Shortcuts through App Intents, share extensions and push
+notifications.
 
-## How I work
+**Behind the app.** TypeScript on Firebase Functions and Cloudflare Workers, with Firestore, D1 and scheduled jobs on
+GitHub Actions. Python for tools and automation.
 
-| Principle | In practice |
-| --- | --- |
-| Build something useful | Start with a specific problem and a working example. |
-| Make progress inspectable | Document changes, tests and reproducible results. |
-| Design with care | Keep interfaces understandable and workflows focused. |
-| Share openly | Publish source, explain limitations and welcome constructive feedback. |
+**Getting it out.** Swift Testing and XCTest, accessibility, localization, App Store pages and review.
 
-## What I'm building next
+## Open source
 
-More focused open-source projects and reusable skills. New work will appear here as it becomes usable, with its own documentation and release history.
+[**Apple Native Engineer Skills**](https://github.com/kayaonur607/apple-native-engineer-skills) teaches coding agents to
+build, fix and publish native Apple apps. It checks the SDK on your Mac instead of trusting what a model remembers.
 
-Bug reports, reproducible examples and documentation improvements are welcome in the relevant repository. For collaboration, reach me at [kayaonur607@gmail.com](mailto:kayaonur607@gmail.com).
+## Contact
+
+[Email](mailto:kayaonur607@gmail.com) · [X](https://x.com/kayaonur607) ·
+[App Store](https://apps.apple.com/developer/id6778129854)
